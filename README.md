@@ -5,8 +5,8 @@ improves NBA franchise attendance in the long run.
 
 ## Research question
 
-Does tanking — sustaining multiple consecutive low-win seasons to accumulate
-draft picks — generate a statistically significant attendance recovery relative
+Does tanking (sustaining multiple consecutive low-win seasons to accumulate
+draft picks) generate a statistically significant attendance recovery relative
 to franchises that did not tank?
 
 ## Key findings
@@ -74,7 +74,7 @@ A team-season is flagged as a tank if:
 
 This avoids flagging one-off bad seasons as intentional tanking.
 
-## Limitations
+## Limitations and Future Research
 
 - No salary/payroll data in this dataset — payroll contraction
   (a strong signal of intentional tanking) cannot be included
