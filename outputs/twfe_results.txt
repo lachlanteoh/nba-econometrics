@@ -1,0 +1,20 @@
+NBA Tanking Analysis — TWFE Results
+Dependent variable: log(avg_attendance)
+Team FE + Year FE | SEs clustered by team
+============================================================
+OLS estimation, Dep. Var.: log_attendance
+Observations: 626
+Fixed-effects: team_name: 30,  season: 21
+Standard-errors: Clustered (team_name) 
+            Estimate Std. Error   t value   Pr(>|t|)    
+tank       -0.004631   0.013573 -0.341185 7.3542e-01    
+playoff     0.038242   0.011463  3.336072 2.3383e-03 ** 
+top5_picks -0.011647   0.007500 -1.552880 1.3130e-01    
+pt_diff     0.006149   0.000952  6.456106 4.5946e-07 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 0.070853     Adj. R2: 0.627687
+                 Within R2: 0.287764
+
+Interpretation:
+Tank coefficient: -0.0046 → approx. -0.5% change in attendance
